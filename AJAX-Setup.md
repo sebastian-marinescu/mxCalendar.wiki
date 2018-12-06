@@ -14,8 +14,6 @@ Calendar-Chunk in resource:
         &tplDetailModal=`Calendar-Detail`
         &tplEvent=`Calendar-Event`
         &tplMonth=`Calendar-Month`
-        &tplCategoryWrap=`Nothing`
-        &tplCategoryItem=`Nothing`
         
         &gmapAPIKey=`[[++google_api_key]]`
         &gmapRegion=`[[++cultureKey]]`
