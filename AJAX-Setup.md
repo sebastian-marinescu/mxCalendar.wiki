@@ -27,7 +27,7 @@ AJAX-Resource (Calendar-API):
     &debug=`0`
     &addJQ=`0`
     &modalView=`1`
-    &ajaxResourceId=`439`
+    &ajaxResourceId=`42`
     &tplDetail=`Calendar-Detail`
     &tplDetailModal=`Calendar-Detail`
     &dateformat=`%d.%m.%Y`
